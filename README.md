@@ -78,10 +78,10 @@ among the moves that change the board. Its totals are in [`v1/baseline.json`](v1
 | nace-ai/drex-v2.0 | 1,000 | 984 | 844 | 4,732 | 512 | 0.1% |
 | google/gemini-decision-1 | 1,000 | 2,477 | 2,418 | 7,032 | 512 | 8.7% |
 | cloudflare/clef | 1,000 | 823 | 688 | 3,320 | 256 | 0.0% |
-| cloudflare/clef-flash | 209 | 843 | 752 | 3,040 | 256 | 0.0% |
+| cloudflare/clef-flash | 481 | 845 | 724 | 3,040 | 256 | 0.0% |
 | Random moves | 1,000 | 1,100 | | 3,184 | | |
 
-Through game 7,209, which ended 2026-11-28.
+Through game 7,481, which ended 2026-11-29.
 <!-- results:end -->
 
 The last model listed is usually still playing its 1,000 games.
