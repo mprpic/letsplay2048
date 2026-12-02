@@ -62,6 +62,7 @@ MODELS = (
     "perplexity/pplx-decider-v1.2",
     "togethercomputer/tev1-4b-experimental",
     "jaredpalmer/kev-4b",
+    "cloudflare/clef-omni",
 )
 GAMES_EACH = 1000
 PACE = 3.0  # seconds from the start of one move to the start of the next

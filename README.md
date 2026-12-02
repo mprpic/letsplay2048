@@ -45,7 +45,7 @@ retried until one succeeds, so an outage delays a game but never decides a move.
 ## Runs
 
 `v1` is one fixed setup: the request above, with the moves always offered in the order up, right,
-down, left, and these eleven models, each playing 1,000 games before the next one starts:
+down, left, and these twelve models, each playing 1,000 games before the next one starts:
 
 1. microsoft/microsoft-decision-1
 2. typesafe/jev-1.13
@@ -58,6 +58,7 @@ down, left, and these eleven models, each playing 1,000 games before the next on
 9. perplexity/pplx-decider-v1.2
 10. togethercomputer/tev1-4b-experimental
 11. jaredpalmer/kev-4b
+12. cloudflare/clef-omni
 
 A change to what the models are shown, or to how their games are dealt, will start `v2` in its
 own directory, so games from different setups are never mixed.
