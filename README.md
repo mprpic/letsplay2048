@@ -80,10 +80,10 @@ among the moves that change the board. Its totals are in [`v1/baseline.json`](v1
 | cloudflare/clef | 1,000 | 823 | 688 | 3,320 | 256 | 0.0% |
 | cloudflare/clef-flash | 1,000 | 829 | 720 | 3,040 | 256 | 0.0% |
 | perplexity/pplx-decider-v1.2 | 1,000 | 2,026 | 1,796 | 7,388 | 512 | 1.5% |
-| togethercomputer/tev1-4b-experimental | 436 | 907 | 804 | 2,932 | 256 | 0.0% |
+| togethercomputer/tev1-4b-experimental | 450 | 906 | 800 | 2,932 | 256 | 0.0% |
 | Random moves | 1,000 | 1,100 | | 3,184 | | |
 
-Through game 9,436, which ended 2026-12-09.
+Through game 9,450, which ended 2026-12-09.
 <!-- results:end -->
 
 The last model listed is usually still playing its 1,000 games.
