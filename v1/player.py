@@ -64,6 +64,7 @@ MODELS = (
     "jaredpalmer/kev-4b",
     "cloudflare/clef-omni",
     "google/gemini-decision-2",
+    "nvidia/nemotron-3.5-decision-8b",
 )
 GAMES_EACH = 1000
 PACE = 3.0  # seconds from the start of one move to the start of the next
