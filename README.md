@@ -84,10 +84,11 @@ among the moves that change the board. Its totals are in [`v1/baseline.json`](v1
 | perplexity/pplx-decider-v1.2 | 1,000 | 2,026 | 1,796 | 7,388 | 512 | 1.5% |
 | togethercomputer/tev1-4b-experimental | 450 | 906 | 800 | 2,932 | 256 | 0.0% |
 | jaredpalmer/kev-4b | 1,000 | 1,210 | 1,128 | 5,120 | 512 | 0.3% |
-| cloudflare/clef-omni | 870 | 800 | 692 | 3,356 | 256 | 0.0% |
+| cloudflare/clef-omni | 1,000 | 801 | 692 | 3,356 | 256 | 0.0% |
+| google/gemini-decision-2 | 50 | 3,960 | 3,476 | 8,048 | 512 | 30.0% |
 | Random moves | 1,000 | 1,100 | | 3,184 | | |
 
-Through game 11,320, which ended 2026-12-23.
+Through game 11,500, which ended 2026-12-24.
 <!-- results:end -->
 
 The last model listed is usually still playing its 1,000 games.
