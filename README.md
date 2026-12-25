@@ -85,10 +85,10 @@ among the moves that change the board. Its totals are in [`v1/baseline.json`](v1
 | togethercomputer/tev1-4b-experimental | 450 | 906 | 800 | 2,932 | 256 | 0.0% |
 | jaredpalmer/kev-4b | 1,000 | 1,210 | 1,128 | 5,120 | 512 | 0.3% |
 | cloudflare/clef-omni | 1,000 | 801 | 692 | 3,356 | 256 | 0.0% |
-| google/gemini-decision-2 | 50 | 3,960 | 3,476 | 8,048 | 512 | 30.0% |
+| google/gemini-decision-2 | 141 | 3,975 | 3,452 | 10,392 | 1,024 | 31.9% |
 | Random moves | 1,000 | 1,100 | | 3,184 | | |
 
-Through game 11,500, which ended 2026-12-24.
+Through game 11,591, which ended 2026-12-25.
 <!-- results:end -->
 
 The last model listed is usually still playing its 1,000 games.
